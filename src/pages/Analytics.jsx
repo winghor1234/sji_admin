@@ -7,6 +7,7 @@ export default function Analytics() {
                 <h3>AI Recommendation</h3>
                 <p className="text-green-400">Buy NVDA 🚀</p>
             </div>
+            {/* k */}
 
             <div className="p-6 bg-[#06251d] rounded-xl border border-white/10">
                 <h3>Risk</h3>
